@@ -125,6 +125,7 @@ Open-source legal practice and case management systems track matters, court date
 | [Legal Case Management System](https://github.com/mlutfy/lcm) [![GitHub_Stars](https://img.shields.github.io/github/stars/mlutfy/lcm?style=social&color=white)](https://github.com/mlutfy/lcm/stargazers) | Case tracking and client contact database for legal-aid organizations | 3 ⭐ | Open Source |
 | [Court Case Management](https://github.com/Sanjays2402/Court-Case-Management) [![GitHub_Stars](https://img.shields.github.io/github/stars/Sanjays2402/Court-Case-Management?style=social&color=white)](https://github.com/Sanjays2402/Court-Case-Management/stargazers) | Case, hearing, advocate, and legal-workflow management system | 1 ⭐ | MIT |
 | [JuriSync](https://github.com/KH-Coder865/JuriSync) [![GitHub_Stars](https://img.shields.github.io/github/stars/KH-Coder865/JuriSync?style=social&color=white)](https://github.com/KH-Coder865/JuriSync/stargazers) | Flask-based legal case database and matter prioritization prototype | 1 ⭐ | Open Source |
+| [Openfront Law Firm](https://github.com/openshiporg/openfront-law-firm) [![GitHub_Stars](https://img.shields.io/github/stars/openshiporg/openfront-law-firm?style=social&color=white)](https://github.com/openshiporg/openfront-law-firm/stargazers) | Law-firm intake, conflicts, matters, documents, time tracking, billing, and client sharing. | 1 ⭐ | MIT |
 
 ---
 
